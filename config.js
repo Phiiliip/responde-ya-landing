@@ -14,10 +14,10 @@ window.RESPONDEYA = {
   // URL que recibe el formulario de "Empezar" (por ejemplo un endpoint de
   // Formspree, un webhook de n8n o un Apps Script de Google).
   // Vacío = el formulario avisa que falta configurarlo y NO finge enviar nada.
-  FORM_ENDPOINT: "",
+  FORM_ENDPOINT: "https://formspree.io/f/xyejpowo",
 
   // Mail de contacto y de derechos sobre datos personales. Vacío = se muestra [DATO].
-  CONTACT_EMAIL: "",
+  CONTACT_EMAIL: "respondeya.oficial@gmail.com",
 
   // Planes. "precio" en número (por mes) o null para mostrar "Consultar".
   // Los volúmenes y lo que incluye cada plan son una propuesta: ajustalos a lo
